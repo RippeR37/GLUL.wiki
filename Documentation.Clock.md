@@ -14,8 +14,8 @@ Resets clock's start time to this moment and returns time elapsed from last rese
 * `double getElapsedTime()`  
 Returns time elapsed from last reset (or creation of clock object) to this moment.
 
-* `static double now()`
-Return current time (in seconds) from creation of application.
+* `static double now()`  
+Return current time (in seconds) from creation of application.  
 
 ### Notes  
 * Clock class uses internally _GLFW_ time functions.
