@@ -7,6 +7,7 @@
 * [Image](Documentation.Image)
 * [Line](Documentation.Line)
 * [Logger](Documentation.Logger)
+    * [LoggerStream](Documentation.LoggerStream)
 * [Point](Documentation.Point)
 * [Rectangle](Documentation.Rectangle)
 * [String](Documentation.String)
