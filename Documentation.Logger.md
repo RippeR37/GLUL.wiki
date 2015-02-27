@@ -6,7 +6,7 @@ This class has alias **Log**.
 
 ### API
 * `static LoggerStream& Stream(const std::string& streamName, const std::string& streamPath)`  
-Creates [LoggerStream](Documentation.LoggerStream) object with given name and file path and returns it for future use.  
+Creates [LoggerStream](Documentation.LoggerStream) object with given name and file path and returns it for future use. If stream already exists than file is closed and new stream is opened (possible in different file). If new stream replaces old stream with same file path, then old stream's data is erased.  
 
 * `static LoggerStream& Stream(const std::string& streamName)`  
 Returns [LoggerStream](Documentation.LoggerStream) object. If logger stream with given name has not been created before, built-in library's stream will be returned.  
