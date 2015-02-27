@@ -5,7 +5,7 @@
 
 
 ### Data types
-* `enum ReadMode { Text, Binary }`  
+* `enum class ReadMode { Text, Binary }`  
 Represents mode in which file should be opened.
 
 ### API
