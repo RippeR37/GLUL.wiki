@@ -1,7 +1,7 @@
 # Time event
 
 ### Description
-**TimeEvent** is class that represent time based events (triggered after some time or occuring for some time).
+**TimeEvent** is class that represent time based events (triggered after some time or occuring for some time). This module rely mostly on [Timers](Documentation.Timer) for managing (updates and execution).
 
 
 ### Data types
@@ -23,8 +23,13 @@ _updateEvent_ - event (functioN) which will be executed at each update call.
 * `bool operator==(const TimeEvent& event)`  
 Checks if two events are the same (compares _\_id_ value).  
   
+* `void execute()`
+If event type is `DelayedEvent`, then executes itself.  
   
+* `void execute(double deltaTime)`
+If event type is `UpdateEvent`, then executes itself with _deltaTime_ parameter.  
   
-> This module is still not finished. Rest of documentation will be published when module will be finished.
-
+Rest of API is self-explanatory (getters, setters, etc.) and will not be described here.  
+  
 ### Notes  
+* This module mostly rely on [Timer](Documentation.Timer) module to manage events.
