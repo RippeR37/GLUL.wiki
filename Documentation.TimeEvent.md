@@ -33,3 +33,4 @@ Rest of API is self-explanatory (getters, setters, etc.) and will not be describ
   
 ### Notes  
 * This module mostly rely on [Timer](Documentation.Timer) module to manage events.
+* To create `UpdateEvent` you have to set `TimeEvent` settings (i.e. time) by yourself. You also have access to these parameteres inside event, which gives you possibility to kill event before it's due time or prolong it's life.
