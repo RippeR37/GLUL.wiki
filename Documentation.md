@@ -11,9 +11,9 @@
 * [Point](Documentation.Point)
 * [Rectangle](Documentation.Rectangle)
 * [String](Documentation.String)
-* [TimeEvent](Documentation.TimeEvent)
 * [TimeLoop](Documentation.TimeLoop)
 * [Timer](Documentation.Timer)
+    * [TimeEvent](Documentation.TimeEvent)
 * [Window](Documentation.Window)
 
 ### OpenGL modules
