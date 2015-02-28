@@ -46,3 +46,4 @@ Rest of API is self-explanatory (getters, setters, static methods etc.) and will
 ### Notes  
 * If start and end points are equall, warning is logged in library's stream.
 * Some of module's methods have static counterpart which takes as first parameter line or as first two start and end point of line segment.
+* For now, library support only 2D line segments. 3D support is planned in future.
