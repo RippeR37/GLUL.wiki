@@ -1,0 +1,30 @@
+# Time event
+
+### Description
+**TimeEvent** is class that represent time based events (triggered after some time or occuring for some time).
+
+
+### Data types
+* `enum class Type`
+    * `DelayedEvent` represents event that will occure after some time
+    * `UpdateEvent` represents event that will occur only for some time (but continuously)
+
+
+### API
+* `TimeEvent(double time, const std::function<void()>& delayedEvent) (constructor)`  
+Creates TimeEvent with `DelayedEvent` type.  
+_time_ - time after which event will be executed.  
+_delayedEvent_ - event (function) which will be executed after given _time.  
+
+* `TimeEvent(const std::function<void(TimeEvent&, double)>& updateEvent)`  
+Creates TimeEvent with `UpdateEvent` type.  
+_updateEvent_ - event (functioN) which will be executed at each update call.
+
+* `bool operator==(const TimeEvent& event)`  
+Checks if two events are the same (compares _\_id_ value).  
+  
+  
+  
+> This module is still not finished. Rest of documentation will be published when module will be finished.
+
+### Notes  
