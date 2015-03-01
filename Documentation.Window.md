@@ -47,5 +47,21 @@ Sets hint for windows that will be created. Must be used before using `create()`
   
 Rest of API is self-explanatory (getters, setters, etc.) and will not be described here.  
   
+
+### Destroy callback
+Many application uses window's is-open flag as end-condition for their programs. For such users there is additional functionality added in form of user-set callback for window destruction event. This way, you can force application to clean up after itself or do something special once window is marked as to be destroyed. This is also the case in built-in [Application framework](Documentation.Framework.Application), where you have to signal exit from application by yourself (see framework example in source code).  
+  
+Usage:  
+* `const bool shouldClose() const`  
+Checks whether window is marked as it should close.  
+
+* `void setDestroyCallback(const std::function<void()>& function)`  
+Set's callback to function executed when window is marked to be closed.  
+  
+
+### FPS Counting  
+Window allows you to count FPS value with specified time intervals. It also allows you to append FPS value to title of window after each time interval and/or execute specified by yourself callback at each time interval.
+
+
 ### Notes  
 * **It is necessery to `create()` window before creating or using any of OpenGL functionality in program. Since _GL_ modules use _RAII_ idiom, user has to create OpenGL context before creating any of _GL::\*_ objects.**
