@@ -1,0 +1,29 @@
+# Roadmap
+
+Roadmap for library containing goals to reach.
+
+### Version 0.1  
+
+* Basic OpenGL wrapper for most of basic OpenGL functionality  
+    * Strongly-typed enums for safety  
+    * Auto-logging error if available  
+* Basic modules to speed-up and ease process of creating applications and games  
+* Logging module  
+* Simple framework for small-to-medium sized applications and games with state-flow  
+
+### Version 0.2  
+
+* Basic GUI based on OpenGL  
+    * Text rendering  
+    * Textfields  
+    * Buttons  
+    * Sliders  
+    * Containers  
+    * and more...  
+
+* Support for more image file types  
+    * JPEG  
+    * PNG  
+    * and more...  
+
+* ?
