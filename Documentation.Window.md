@@ -64,4 +64,6 @@ Window allows you to count FPS value with specified time intervals. It also allo
 
 
 ### Notes  
-* **It is necessery to `create()` window before creating or using any of OpenGL functionality in program. Since _GL_ modules use _RAII_ idiom, user has to create OpenGL context before creating any of _GL::\*_ objects.**
+* **It is necessery to `create()` window before creating or using any of OpenGL functionality in program.** 
+* ~~Since _GL_ modules use _RAII_ idiom, user has to create OpenGL context before creating any of _GL::\*_ objects.~~ 
+* Since 2015.03.05 commit [253f94a](https://github.com/RippeR37/Utility-Library/commit/253f94aa132dd86d153ffafebf7bed66993a58a4) library uses _RAII_ differently. Resources are still freed when object is destryoed, but they are created at first use (`bind()`, `use()` etc.). Now you can freely create objects without using them prior to creation of OpenGL context.
