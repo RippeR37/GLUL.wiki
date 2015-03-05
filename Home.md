@@ -4,4 +4,4 @@
 * [Common mistakes](CommonMistakes)
 * Tutorials
 * [Roadmap](RoadMap)
-* [Applications and games built with this library](Showcase)
+* [Applications and games built with this library](ExampleProjects)
