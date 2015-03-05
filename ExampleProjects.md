@@ -2,7 +2,7 @@
 
 ### Pre-publicated versions
 
-This projects used very early versions of this library, where it was expanded to support new features needed by them. They are not re-written to support current version of library, but most of reccuring modules were added to it with time.
+This projects used very early versions of this library (often as part of application), where it was expanded to support new features needed by them. These projects are not re-written to support current version of library, but most of reccuring modules were added to it with time. Library was built to support writing these projects and since then it evolved in something bigger.
 
 * [Hexanoid](https://github.com/RippeR37/Hexanoid) - arkanoid-like game with maps in shape of hexagon.
 * [Bubbler](https://github.com/RippeR37/Bubbler) - frogger-like game in 3D.
