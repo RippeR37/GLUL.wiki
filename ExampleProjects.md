@@ -10,7 +10,7 @@ This projects used very early versions of this library, where it was expanded to
 
 ### Version 0.1
 
-No projects developed with this version yet.
+* [OpenGL OBJ model viewer](https://github.com/RippeR37/OpenGL-OBJ-Viewer) - OBJ model file viewer. Supports materials and textures.
 
 
 ### Your project
