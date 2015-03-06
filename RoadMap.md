@@ -2,6 +2,7 @@
 
 Roadmap for library containing goals to reach.
 
+
 ### Version 0.1  
 
 * Basic OpenGL wrapper for most of basic OpenGL functionality  
@@ -10,6 +11,7 @@ Roadmap for library containing goals to reach.
 * Basic modules to speed-up and ease process of creating applications and games  
 * Logging module  
 * Simple framework for small-to-medium sized applications and games with state-flow  
+
 
 ### Version 0.2  
 
@@ -27,3 +29,8 @@ Roadmap for library containing goals to reach.
     * and more...  
 
 * ?
+
+
+### Version 0.3
+
+* Full implementation of OpenGL context manager  
