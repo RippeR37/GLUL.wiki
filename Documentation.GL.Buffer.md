@@ -63,3 +63,6 @@ Rest of API is self-explanatory (getters, setters, etc.) and will not be describ
 ### Notes  
 * It is necessary to use `create()` method before using other functionality of this module. Object is `create()`-ed automatically in first use of `getID()` or `bind()` methods.  
 * Mapping functionality is not yet implemented.  
+* There are more-detailed implementations for specific targets, like:
+    * [Pixel Buffer Object wrapper](Documentation.GL.PixelBuffer)
+    * [Vertex Buffer Object wrapper](Documentation.GL.VertexBuffer)  
