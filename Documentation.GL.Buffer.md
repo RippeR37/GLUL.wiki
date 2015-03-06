@@ -61,4 +61,5 @@ Rest of API is self-explanatory (getters, setters, etc.) and will not be describ
 * [VertexBuffer](Documentation.GL.VertexBuffer)  
   
 ### Notes  
-* It is necessary to use `create()` method before using other functionality of this module. Object is `create()`-ed automatically in first use of `getID()` or `bind()` methods.
+* It is necessary to use `create()` method before using other functionality of this module. Object is `create()`-ed automatically in first use of `getID()` or `bind()` methods.  
+* Mapping functionality is not yet implemented.  
