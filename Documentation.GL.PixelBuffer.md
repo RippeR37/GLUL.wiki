@@ -1,7 +1,7 @@
 # PixelBuffer
 
 ### Description
-**PixelBuffer** - wrapper for [Pixel Buffer Objects](https://www.opengl.org/wiki/Pixel_Buffer_Object) (PBO).
+**PixelBuffer** - wrapper for [Pixel Buffer Objects](https://www.opengl.org/wiki/Pixel_Buffer_Object) (PBO). This module inherits after [Buffer](Documentation.GL.Buffer) module and extends it functionality with pixel read/write functionality.
 
 
 ### Data types
