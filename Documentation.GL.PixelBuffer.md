@@ -57,8 +57,9 @@ Wrapper for `glTexImage2D(...)` function.
 
 * void setTexImage3D(GLint level, InternalFormat internalFormat, GLsizei width, GLsizei height, GLsizei depth, GLint border, DataFormat format, DataType type, const GLvoid* data)`  
 Wrapper for `glTexImage3D(...)` function.  
-
-
+  
+> **This module inherits functionality from [Buffer](Documentation.GL.Buffer) module.**  
+  
 Rest of API is self-explanatory (getters, setters, etc.) and will not be described here.  
   
 ### Notes  
