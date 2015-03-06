@@ -34,9 +34,11 @@ Binds VBO to proper target.
 
 * `void setData(const Data& data)`  
 Sets data from given parameter (pointer to data, size, list of attributes).  
-
-> This module inherits functionality from [Buffer](Documentation.GL.Buffer) module.
-
+  
+  
+> **This module inherits functionality from [Buffer](Documentation.GL.Buffer) module.**
+  
+  
 Rest of API is self-explanatory (getters, setters, etc.) and will not be described here.  
   
 ### Notes  
