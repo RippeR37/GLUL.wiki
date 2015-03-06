@@ -1,7 +1,7 @@
 # VertexBuffer
 
 ### Description
-**VertexBuffer** - wrapper for Vertex Buffer Objects (VBO). This module inherits after [Buffer](Documentation.GL.Buffer) module and extends it functionality with vertex attributes and specific functionality.  
+**VertexBuffer** - wrapper for [Vertex Buffer Objects](https://www.opengl.org/wiki/Vertex_Specification#Vertex_Buffer_Object) (VBO). This module inherits after [Buffer](Documentation.GL.Buffer) module and extends it functionality with vertex attributes and specific functionality.  
 
 
 ### Data types
@@ -13,6 +13,7 @@ Represents (in one of possible ways) data to be assigned to VBO. It consists of:
 
 
 ### API
+
 * `VertexBuffer() (constructor)`  
 Creates uninitialized buffer with already set _target_ parameter.  
 
@@ -34,6 +35,7 @@ Binds VBO to proper target.
 * `void setData(const Data& data)`  
 Sets data from given parameter (pointer to data, size, list of attributes).  
 
+> This module inherits functionality from [Buffer](Documentation.GL.Buffer) module.
 
 Rest of API is self-explanatory (getters, setters, etc.) and will not be described here.  
   
