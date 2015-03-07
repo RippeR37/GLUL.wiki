@@ -4,6 +4,13 @@
 **Framebuffer** - wrapper for OpenGL [framebuffer objects](https://www.opengl.org/wiki/Framebuffer_Object) (FBOs).
 
 
+### Data types
+* `enum class Status { ... }`  
+Represents possible status values for framebuffer object.  
+* `enum class AttachmentType`  
+Represents possible attachment types.  
+
+
 ### API
 * `Framebuffer() (constructor)`  
 Creates uninitialized Framebuffer instance.  
