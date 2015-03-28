@@ -13,6 +13,6 @@ This projects used very early versions of this library (often as part of applica
 * [OpenGL OBJ model viewer](https://github.com/RippeR37/OpenGL-OBJ-Viewer) - OBJ model file viewer. Supports materials and textures.
 
 
-### Your project
+### Your projects
 
 If you used this library to create interesting project, please inform me and i'll list it here.
