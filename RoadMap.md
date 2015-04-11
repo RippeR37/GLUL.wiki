@@ -37,3 +37,4 @@ Roadmap for library containing goals to reach.
 * Basic modules to speed-up and ease process of creating applications and games  
 * Logging module  
 * Simple framework for small-to-medium sized applications and games with state-flow  
+* Other popular and helpful modules  
