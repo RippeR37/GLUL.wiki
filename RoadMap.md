@@ -3,14 +3,9 @@
 Roadmap for library containing goals to reach.
 
 
-### Version 0.1  
+### Version 0.3
 
-* Basic OpenGL wrapper for most of basic OpenGL functionality  
-    * Strongly-typed enums for safety  
-    * Auto-logging error if available  
-* Basic modules to speed-up and ease process of creating applications and games  
-* Logging module  
-* Simple framework for small-to-medium sized applications and games with state-flow  
+* Full implementation of OpenGL context manager  
 
 
 ### Version 0.2  
@@ -34,6 +29,11 @@ Roadmap for library containing goals to reach.
 * ?
 
 
-### Version 0.3
+### Version 0.1  
 
-* Full implementation of OpenGL context manager  
+* Basic OpenGL wrapper for most of basic OpenGL functionality  
+    * Strongly-typed enums for safety  
+    * Auto-logging error if available  
+* Basic modules to speed-up and ease process of creating applications and games  
+* Logging module  
+* Simple framework for small-to-medium sized applications and games with state-flow  
