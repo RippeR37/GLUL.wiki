@@ -23,9 +23,12 @@ Roadmap for library containing goals to reach.
     * Containers  
     * and more...  
 
-* Support for more image file types  
-    * JPEG  
-    * PNG  
+* Better support for more images
+    * BMP - read & save  
+    * TGA - read & save  
+    * JPEG - read  
+    * PNG - read  
+    * basic image-based algorithms  
     * and more...  
 
 * ?
