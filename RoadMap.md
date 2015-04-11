@@ -29,7 +29,7 @@ Roadmap for library containing goals to reach.
 * ?
 
 
-### Version 0.1  
+### Version 0.1  &#10004;
 
 * Basic OpenGL wrapper for most of basic OpenGL functionality  
     * Strongly-typed enums for safety  
