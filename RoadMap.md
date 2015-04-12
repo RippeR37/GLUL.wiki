@@ -31,7 +31,7 @@ Roadmap for library containing goals to reach.
     * JPEG - read
     * PNG - read
     * basic image-based algorithms
-    * and more...
+    * and [more](https://github.com/RippeR37/Utility-Library/issues/33)...
 * Platform independent build system
     * Visual Studio project on Windows
     * CMake script on Windows/Linux
