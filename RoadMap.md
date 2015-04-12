@@ -39,8 +39,6 @@ Roadmap for library containing goals to reach.
     * Visual Studio project on Windows
     * CMake script on Windows/Linux
 
-* Documentation (on GitHub wiki)
-
 
 ### Version 0.1  &#10004;
 
