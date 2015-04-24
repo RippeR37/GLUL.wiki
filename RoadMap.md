@@ -8,7 +8,7 @@ Roadmap for library containing goals to reach.
 * Full implementation of OpenGL context manager
 
 
-### Version 0.3  
+### Version 0.3
 
 * Input managment subsystem (platform independent)
 * GUI based on OpenGL
@@ -19,7 +19,7 @@ Roadmap for library containing goals to reach.
     * and more...
 
 
-### Version 0.2  
+### Version 0.2 &#10004;
 
 * Basic GUI module
     * Component
@@ -37,7 +37,7 @@ Roadmap for library containing goals to reach.
     * CMake script on Windows/Linux
 
 
-### Version 0.1  &#10004;
+### Version 0.1 &#10004;
 
 * Basic OpenGL wrapper for most of basic OpenGL functionality
     * Strongly-typed enums for safety
