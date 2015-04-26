@@ -11,6 +11,7 @@ Roadmap for library containing goals to reach.
 ### Version 0.3
 
 * Input managment subsystem (platform independent)
+* Hide usage of other libraries to remove need for including their headers
 * GUI based on OpenGL
     * Textfields
     * Buttons
