@@ -1,4 +1,4 @@
-## Welcome to the Utility Library wiki!
+## Welcome to the GLUL wiki!
 
 * [Documentation](Documentation)
 * [Common mistakes](CommonMistakes)
