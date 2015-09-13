@@ -1,6 +1,5 @@
 ## Welcome to the GLUL wiki!
 
-* [Documentation](Documentation)
 * [Common mistakes](CommonMistakes)
 * Tutorials
 * [Roadmap](RoadMap)
