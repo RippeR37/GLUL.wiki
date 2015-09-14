@@ -14,10 +14,10 @@ Roadmap for library containing goals to reach.
 * Hide usage of other libraries to remove need for including their headers
 * Manager for Windows objects
 * GUI based on OpenGL
-    * Textfields
     * Buttons
-    * Sliders
+    * CheckBoxes
     * Containers
+    * TextFields
     * and more...
 
 
