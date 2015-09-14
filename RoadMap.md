@@ -6,9 +6,19 @@ Roadmap for library containing goals to reach.
 ### Version 0.4
 
 * Full implementation of OpenGL context manager
+* More OpenGL-related functionality implemented
+* Complex framework
+* Better unit-test code coverage
+* In-source code documentation (& built with doxygen)
+* More GUI components, eg:
+    * Panels
+    * Sliders
+    * Radio buttons
+    * Comboboxes
+* And more!
 
 
-### Version 0.3
+### Version 0.3 &#10004;
 
 * Input managment subsystem (platform independent)
 * Hide usage of other libraries to remove need for including their headers
