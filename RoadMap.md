@@ -5,7 +5,7 @@ Roadmap for library containing goals to reach.
 
 ### Version 0.4
 
-* Refactor GL++ module, add new functionality, make existing functionality more coherent
+* Refactor GL++ module, add new functionality
 * Full implementation of OpenGL context manager
 * More OpenGL-related functionality implemented
 * Complex framework
