@@ -17,6 +17,7 @@ Roadmap for library containing goals to reach.
     * Sliders
     * Radio buttons
     * Comboboxes
+    * Message boxes / popups
 * And more!
 
 
