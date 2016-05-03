@@ -3,6 +3,19 @@
 Roadmap for library containing goals to reach.
 
 
+### Version 0.5
+
+* Implement 2D module
+    * Text
+    * Rectangle
+    * Ellipse
+        * Circle
+    * Other shapes
+    * And more...
+* Rewrite GUI module using 2D module
+* ?
+
+
 ### Version 0.4
 
 * Refactor GL++ module
