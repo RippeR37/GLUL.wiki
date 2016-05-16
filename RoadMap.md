@@ -5,14 +5,10 @@ Roadmap for library containing goals to reach.
 
 ### Version 0.5
 
-* Implement 2D module
-    * Text
-    * Rectangle
-    * Ellipse
-        * Circle
-    * Other shapes
-    * And more...
-* Rewrite GUI module using 2D module
+* Better implementation of OpenGL context manager
+* Better unit-test code coverage
+* In-source code documentation (& built with doxygen)
+* Complex framework
 * ?
 
 
@@ -20,18 +16,20 @@ Roadmap for library containing goals to reach.
 
 * Refactor GL++ module
 * More OpenGL-related functionality implemented
-* Full implementation of OpenGL context manager
 * Missing JPEG/PNG write functionality
-* Complex framework
-* Better unit-test code coverage
-* In-source code documentation (& built with doxygen)
-* More GUI components, eg:
-    * Panels
-    * Sliders
-    * Radio buttons
-    * Comboboxes
-    * Message boxes / popups
-* And more!
+* 2D module
+    * Text
+    * Primitives/shapes
+    * Batching
+    * And more...
+* GUI improvements, like:
+    * New widgets:
+        * Panels
+        * Sliders
+        * Radio buttons
+        * Comboboxes
+        * Message boxes / popups
+    * Integration with 2D module
 
 
 ### Version 0.3 &#10004;
