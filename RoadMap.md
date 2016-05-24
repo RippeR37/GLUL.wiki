@@ -3,14 +3,23 @@
 Roadmap for library containing goals to reach.
 
 
+### Along the way
+
+* Better implementation of OpenGL context manager
+* Better unit-test code coverage
+* In-source code documentation (& built with doxygen)
+
 ### Version 0.5
 
 * Refactor GL++ module
 * More OpenGL-related functionality implemented
-* Better implementation of OpenGL context manager
-* Better unit-test code coverage
-* In-source code documentation (& built with doxygen)
 * Complex framework
+* 3D module
+    * Primitives
+    * Shapes
+    * Batching
+    * Model loading
+    * And more...
 * ?
 
 
