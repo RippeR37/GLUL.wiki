@@ -20,7 +20,8 @@ Roadmap for library containing goals to reach.
     * Batching
     * Model loading
     * And more...
-* ?
+* Integration with scripting engine (yet to be decided)
+    * Integrate it with GUI system to provide way to configure GUI from scripts instead of hardcoding it
 
 
 ### Version 0.4
